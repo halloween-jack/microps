@@ -1,0 +1,9 @@
+services:
+  dev:
+    build: .
+    volumes:
+      - .:/workspace
+    privileged: true
+    network_mode: "bridge"
+    stdin_open: true
+    tty: true
